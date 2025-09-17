@@ -1,0 +1,40 @@
+# Python 虚拟环境
+venv/
+/venv/
+env/
+/env/
+.env
+
+# IDE 配置文件
+.idea/
+.vscode/
+
+# Jupyter Notebook 缓存
+.ipynb_checkpoints/
+
+# Python 缓存和字节码文件
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 操作系统生成的文件
+.DS_Store
+Thumbs.db
+
+# 模型检查点、数据和日志文件 (重要！)
+checkpoints/
+*.pth.tar
+*.pth
+*.h5
+*.csv
+*.zip
+*.log
+
+# 构建与测试产物
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/

@@ -1,0 +1,10 @@
+torch
+torchvision
+timm
+scikit-learn
+matplotlib
+seaborn
+numpy
+tqdm
+onnx
+onnx-simplifier
